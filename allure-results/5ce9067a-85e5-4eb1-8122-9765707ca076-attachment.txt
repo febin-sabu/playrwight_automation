@@ -1,0 +1,22 @@
+Test setup complete - navigated to home
+🔐 Logging in with email: febins
+⚠️ No navigation detected, checking for error messages
+Logged User Profile Name: febins
+Tablets Button is Visible
+Clicked on Tablets Button
+First Product is Visible
+Selected the First Product
+Product Title:  HP ELITE X2 1011 G1 TABLET 
+Product Price Raw:  $1,279.00
+                SOLD OUT
+                
+Product Price: $1,279.00
+Clicked Add to Cart Button
+Hovered over Cart Popup
+Is Cart Popup Visible: true
+Clicked on Cart Popup
+Total Price in Cart: $1,279.00
+Clicked Checkout Button
+Shipment Total Price: $1,279.00
+Selected Card Payment Option
+Clicked Edit Card Details

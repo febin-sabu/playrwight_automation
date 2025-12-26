@@ -1,0 +1,5 @@
+Test setup complete - navigated to home
+🧪 Starting Test: Invalid Login with Wrong Password
+🔐 Logging in with email: febins
+⚠️ No navigation detected, checking for error messages
+❌ Error message displayed: Incorrect user name or password.

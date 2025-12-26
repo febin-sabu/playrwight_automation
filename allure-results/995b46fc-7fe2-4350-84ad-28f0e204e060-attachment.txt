@@ -1,0 +1,3 @@
+Test setup complete - navigated to home
+🔐 Logging in with email: febins
+⚠️ No navigation detected, checking for error messages

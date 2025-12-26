@@ -1,0 +1,8 @@
+Test setup complete - navigated to home
+🧪 Starting Test: Registration with Invalid Email
+Navigated to Registration Page
+Email format validation for "invalideemail": Failed (as expected) - true
+⏳ Waiting for register form to load...
+Checked if Email Error Message is Visible
+Email Error Message: Your email address isn't formatted correctly
+Checked if Register Button is Disabled

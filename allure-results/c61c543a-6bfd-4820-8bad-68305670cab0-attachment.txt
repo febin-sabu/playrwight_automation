@@ -1,0 +1,34 @@
+Test setup complete - navigated to home
+Starting Test: User Registration
+Speaker Button is Visible
+Clicked on Speaker Button
+First Product is Visible
+Selected the First Product
+Product Title:  BOSE SOUNDLINK WIRELESS SPEAKER 
+Product Price Raw:  $129.00
+                SOLD OUT
+                
+Product Price: $129.00
+Clicked Add to Cart Button
+Hovered over Cart Popup
+Is Cart Popup Visible: true
+Clicked on Cart Popup
+Total Price in Cart: $129.00
+Clicked Checkout Button
+Login Form is Visible on Order Payment Page
+🔐 Logging in with username: febins
+Entered Username in Order Payment Page
+Clicked Login Button on Order Payment Page
+User Shipping Info: 
+                    
+                    
+                    febins 
+                
+Shipment Total Price: $129.00
+Selected Safe Payment Option
+Entered Safe Pay Credentials
+Clicked Pay Now Button
+Order placed successfully, Test Completed
+Order Confirmation Message: Thank you for buying with Advantage
+Tracking Number: 4769520942
+Order Number: 4769548248

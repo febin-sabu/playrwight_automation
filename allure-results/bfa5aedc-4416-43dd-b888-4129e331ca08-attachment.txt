@@ -1,0 +1,10 @@
+Test setup complete - navigated to home
+Starting Test: User Registration
+Navigated to Registration Page
+Email format validation for "testuser_12e6f681@automation.com": true
+⏳ Waiting for register form to load...
+Clicked Create Account Button
+Checked if Register Button is Enabled
+Clicked Register Button
+Registration completed and navigated to Home Page
+Registered User Profile Name: user_c8c26e84

@@ -1,0 +1,184 @@
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+  - complementary [ref=e2]:
+    - list [ref=e3]:
+      - listitem [ref=e4]:
+        - link [ref=e5] [cursor=pointer]:
+          - /url: javascript:void(0)
+          - img [ref=e6]
+      - listitem [ref=e8]:
+        - link "2" [ref=e9] [cursor=pointer]:
+          - /url: javascript:void(0)
+          - img [ref=e10]
+          - generic [ref=e12]: "2"
+      - listitem [ref=e13] [cursor=pointer]:
+        - link "febins" [ref=e14]:
+          - /url: javascript:void(0)
+          - generic "USER":
+            - img [ref=e15]
+          - generic [ref=e17]: febins
+  - banner [ref=e18]:
+    - navigation:
+      - list [ref=e19]:
+        - listitem [ref=e20]:
+          - link [ref=e21] [cursor=pointer]:
+            - /url: javascript:void(0)
+            - img [ref=e22]
+            - img [ref=e23]
+        - listitem [ref=e25]:
+          - link "ShoppingCart" [ref=e26] [cursor=pointer]:
+            - /url: "#/shoppingCart"
+            - img [ref=e27]
+            - generic [ref=e29]: "2"
+          - list:
+            - listitem
+        - listitem [ref=e30]:
+          - link "UserMenu" [ref=e31] [cursor=pointer]:
+            - /url: javascript:void(0)
+            - text: febins
+            - generic "USER" [ref=e32]:
+              - img [ref=e33]
+        - listitem [ref=e35]:
+          - generic [ref=e39] [cursor=pointer]:
+            - generic "SEARCH" [ref=e40]:
+              - img [ref=e41]
+            - generic:
+              - textbox "Search AdvantageOnlineShopping.com" [ref=e43]
+              - img [ref=e45]
+        - listitem
+        - listitem
+        - listitem
+        - listitem
+      - link "dvantage DEMO" [ref=e47] [cursor=pointer]:
+        - /url: "#/"
+        - img [ref=e48]
+        - generic [ref=e50]: dvantage
+        - generic [ref=e51]: DEMO
+  - generic [ref=e52]:
+    - navigation [ref=e53]:
+      - link "HOME/" [ref=e54] [cursor=pointer]:
+        - /url: "#/"
+      - link "SHOPPING CART/" [ref=e55] [cursor=pointer]:
+        - /url: "#/shoppingCart"
+      - generic [ref=e56]: ORDER PAYMENT
+    - article [ref=e58]:
+      - heading "ORDER PAYMENT" [level=3] [ref=e59]
+      - generic [ref=e60]:
+        - generic [ref=e62]:
+          - generic [ref=e63]:
+            - generic [ref=e64]: 1. SHIPPING DETAILS
+            - generic [ref=e65]: 2. PAYMENT METHOD
+          - generic [ref=e68]:
+            - heading "Recipient details" [level=6] [ref=e69]
+            - generic [ref=e70]:
+              - generic [ref=e71]:
+                - generic [ref=e72]:
+                  - textbox [ref=e73]: febins
+                  - generic [ref=e74]: First Name
+                - list
+              - generic [ref=e75]:
+                - generic [ref=e76]:
+                  - textbox [ref=e77]
+                  - generic [ref=e78]: Last Name
+                - list
+            - generic [ref=e80]:
+              - generic [ref=e81]:
+                - textbox [ref=e82]
+                - generic [ref=e83]: Phone Number
+              - list
+            - heading "Address" [level=6] [ref=e84]
+            - generic [ref=e85]:
+              - generic [ref=e86]:
+                - generic [ref=e87]:
+                  - generic [ref=e88]: "*"
+                  - listbox [ref=e89]:
+                    - option [selected]
+                  - generic [ref=e90]: Country
+                - list:
+                  - listitem
+              - generic [ref=e91]:
+                - generic [ref=e92]:
+                  - textbox [ref=e93]
+                  - generic [ref=e94]: City
+                - list
+            - generic [ref=e95]:
+              - generic [ref=e96]:
+                - generic [ref=e97]:
+                  - textbox [ref=e98]
+                  - generic [ref=e99]: Address
+                - list
+              - generic [ref=e100]:
+                - generic [ref=e101]:
+                  - textbox [ref=e102]
+                  - generic [ref=e103]: Postal Code
+                - list
+            - generic [ref=e105]:
+              - generic [ref=e106]:
+                - textbox [ref=e107]
+                - generic [ref=e108]: State / Province / Region
+              - list
+            - generic [ref=e109]:
+              - checkbox [checked] [ref=e110] [cursor=pointer]
+              - generic [ref=e111]: Save changes in profile for future use
+            - generic:
+              - button "NEXT" [disabled] [ref=e113]
+              - generic [ref=e114] [cursor=pointer]: BACK
+          - text: "4886"
+        - generic [ref=e115]:
+          - heading "ORDER SUMMARY" [level=5] [ref=e116]
+          - generic [ref=e117]: 2 ITEMS
+          - generic [ref=e118]:
+            - generic [ref=e119]: PRODUCT
+            - generic [ref=e120]: TOTAL
+          - table [ref=e123] [cursor=pointer]:
+            - rowgroup [ref=e124]:
+              - 'row "imgProduct HP ELITE X2 1011 G1 TABLET QTY: 1 Color: BLACK $1,279.00" [ref=e125]':
+                - cell "imgProduct" [ref=e126]:
+                  - link "imgProduct" [ref=e127]:
+                    - /url: "#/product/17?color=414141&quantity=1&pageState=edit"
+                    - img "imgProduct" [ref=e128]
+                - 'cell "HP ELITE X2 1011 G1 TABLET QTY: 1 Color: BLACK" [ref=e129]':
+                  - 'link "HP ELITE X2 1011 G1 TABLET QTY: 1 Color: BLACK" [ref=e130]':
+                    - /url: "#/product/17?color=414141&quantity=1&pageState=edit"
+                    - heading "HP ELITE X2 1011 G1 TABLET" [level=3] [ref=e131]
+                    - generic [ref=e132]: "QTY: 1"
+                    - generic [ref=e133]: "Color: BLACK"
+                - cell "$1,279.00" [ref=e134]:
+                  - paragraph [ref=e135]: $1,279.00
+              - 'row "imgProduct BOSE SOUNDLINK WIRELESS SPE... QTY: 1 Color: TURQUOISE $129.00" [ref=e136]':
+                - cell "imgProduct" [ref=e137]:
+                  - link "imgProduct" [ref=e138]:
+                    - /url: "#/product/25?color=55CDD5&quantity=1&pageState=edit"
+                    - img "imgProduct" [ref=e139]
+                - 'cell "BOSE SOUNDLINK WIRELESS SPE... QTY: 1 Color: TURQUOISE" [ref=e140]':
+                  - 'link "BOSE SOUNDLINK WIRELESS SPE... QTY: 1 Color: TURQUOISE" [ref=e141]':
+                    - /url: "#/product/25?color=55CDD5&quantity=1&pageState=edit"
+                    - heading "BOSE SOUNDLINK WIRELESS SPE..." [level=3] [ref=e142]
+                    - generic [ref=e143]: "QTY: 1"
+                    - generic [ref=e144]: "Color: TURQUOISE"
+                - cell "$129.00" [ref=e145]:
+                  - paragraph [ref=e146]: $129.00
+          - generic [ref=e147]:
+            - generic [ref=e148]:
+              - text: SHIPPING
+              - generic [ref=e149]: $0.00
+            - generic [ref=e150]:
+              - text: TOTAL
+              - generic [ref=e151]: $1,408.00
+    - contentinfo [ref=e152]:
+      - generic [ref=e153]:
+        - heading "FOLLOW US" [level=3] [ref=e154]
+        - generic [ref=e155]:
+          - link "icon":
+            - /url: " https://www.facebook.com/MicroFocus/"
+            - img "icon" [ref=e156] [cursor=pointer]
+          - link "icon":
+            - /url: https://twitter.com/MicroFocus
+            - img "icon" [ref=e157] [cursor=pointer]
+          - link "icon":
+            - /url: https://www.linkedin.com/company/1024?trk=tyah&trkInfo=clickedVertical%3Ashowcase%2CclickedEntityId%3A1024%2Cidx%3A2-1-2%2CtarId%3A145431482.327%2Ctas%3Ahewlett%20packard%20enterprise%20software
+            - img "icon" [ref=e158] [cursor=pointer]
+        - generic [ref=e159]: © Advantage Inc, 2024. Release 3.3
+```
