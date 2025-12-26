@@ -1,4 +1,0 @@
-Test setup complete - navigated to home
-🧪 Starting Test: Valid Login
-🔐 Logging in with email: febins
-⚠️ No navigation detected, checking for error messages
